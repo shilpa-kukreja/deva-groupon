@@ -50,7 +50,7 @@ export default function PopularBrandsPage() {
       // Remove leading slash if present to avoid double slashes
       let cleanPath = imgPath.startsWith('/') ? imgPath.substring(1) : imgPath;
       
-      const fullUrl = `https://devagroupon-1.onrender.com/${cleanPath}`;
+      const fullUrl = `https://deva-groupon.onrender.com/${cleanPath}`;
       
       // Validate URL
       new URL(fullUrl);

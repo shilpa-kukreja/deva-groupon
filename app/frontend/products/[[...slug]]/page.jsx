@@ -259,7 +259,7 @@ export default function ProductsPage() {
       cleanPath = cleanPath.substring(1);
     }
 
-    return `https://devagroupon-1.onrender.com/${cleanPath}`;
+    return `https://deva-groupon.onrender.com/${cleanPath}`;
   }, []);
 
   useEffect(() => {

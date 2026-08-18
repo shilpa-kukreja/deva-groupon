@@ -41,9 +41,9 @@ const AdminDashboard = () => {
     try {
       setLoading(true);
       const [statsRes, chartsRes, overviewRes] = await Promise.all([
-        fetch('https://devagroupon-1.onrender.com/api/dashboard/stats'),
-        fetch('https://devagroupon-1.onrender.com/api/dashboard/charts'),
-        fetch('https://devagroupon-1.onrender.com/api/dashboard/overview')
+        fetch('https://deva-groupon.onrender.com/api/dashboard/stats'),
+        fetch('https://deva-groupon.onrender.com/api/dashboard/charts'),
+        fetch('https://deva-groupon.onrender.com/api/dashboard/overview')
       ]);
 
       if (!statsRes.ok || !chartsRes.ok || !overviewRes.ok) {

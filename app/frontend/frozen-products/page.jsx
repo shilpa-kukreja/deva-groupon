@@ -322,7 +322,7 @@ export default function FrozenProductsPage() {
       cleanPath = cleanPath.substring(1);
     }
     
-    return `https://devagroupon-1.onrender.com/${cleanPath}`;
+    return `https://deva-groupon.onrender.com/${cleanPath}`;
   };
 
   const FilterSection = ({ title, children, isExpanded = false }) => (

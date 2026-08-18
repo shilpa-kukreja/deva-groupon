@@ -21,7 +21,7 @@ export default function ListBlog() {
     const fetchBlogs = async () => {
       try {
         setLoading(true);
-        const response = await axios.get("https://devagroupon-1.onrender.com/api/blog/getblog");
+        const response = await axios.get("https://deva-groupon.onrender.com/api/blog/getblog");
         
         if (response.data && Array.isArray(response.data)) {
           setBlogs(response.data);
@@ -84,7 +84,7 @@ export default function ListBlog() {
   const handleDelete = async (id) => {
     try {
       const response = await axios.delete(
-        `https://devagroupon-1.onrender.com/api/blog/${id}`
+        `https://deva-groupon.onrender.com/api/blog/${id}`
       );
       // alert(response.data.message || "Blog deleted successfully");
       setBlogs((prevBlogs) => prevBlogs.filter((blog) => blog._id !== id));
@@ -102,7 +102,7 @@ export default function ListBlog() {
         Name: blog.blogName,
         Description: blog.blogDescription || "No description",
         Date: new Date(blog.createdAt || Date.now()).toLocaleDateString(),
-        Image: `https://devagroupon-1.onrender.com${blog.blogImg}`
+        Image: `https://deva-groupon.onrender.com${blog.blogImg}`
       }));
       
       const worksheet = XLSX.utils.json_to_sheet(dataToExport);
@@ -261,7 +261,7 @@ export default function ListBlog() {
                               <td className="px-6 py-4">
                                 <div className="flex-shrink-0 h-16 w-16 rounded-md overflow-hidden border border-gray-200">
                                   <img
-                                    src={`https://devagroupon-1.onrender.com${blog.blogImg}`}
+                                    src={`https://deva-groupon.onrender.com${blog.blogImg}`}
                                     alt={blog.blogName}
                                     className="h-16 w-16 object-cover"
                                     onError={(e) => {

@@ -82,7 +82,7 @@
 //   // Fetch categories
 //   const fetchCategories = async () => {
 //     try {
-//       const res = await fetch("https://devagroupon-1.onrender.com/api/product/categories");
+//       const res = await fetch("https://deva-groupon.onrender.com/api/product/categories");
 //       const data = await res.json();
 //       if (data.success) {
 //         setCategories(data.data);
@@ -106,7 +106,7 @@
 //       setLoading(true);
 //       console.log("Fetching product with ID:", id);
 
-//       const response = await axios.get(`https://devagroupon-1.onrender.com/api/product/products/${id}`);
+//       const response = await axios.get(`https://deva-groupon.onrender.com/api/product/products/${id}`);
 //       console.log("Full API Response:", response);
 
 //       if (response.data.success) {
@@ -168,7 +168,7 @@
 //         if (product.thumbImg) {
 //           const thumbUrl = product.thumbImg.startsWith('http')
 //             ? product.thumbImg
-//             : `https://devagroupon-1.onrender.com/${product.thumbImg}`;
+//             : `https://deva-groupon.onrender.com/${product.thumbImg}`;
 //           setImagePreview(thumbUrl);
 //           console.log("Thumbnail preview set:", thumbUrl);
 //         }
@@ -177,7 +177,7 @@
 //         if (product.galleryImg?.length > 0) {
 //           const galleryUrls = product.galleryImg.map(img =>
 //             typeof img === 'string' && !img.startsWith('http')
-//               ? `https://devagroupon-1.onrender.com/${img}`
+//               ? `https://deva-groupon.onrender.com/${img}`
 //               : img
 //           );
 //           setGalleryPreviews(galleryUrls);
@@ -321,8 +321,8 @@
 //       }
 
 //       const url = isEditMode
-//         ? `https://devagroupon-1.onrender.com/api/product/products/${id}`
-//         : "https://devagroupon-1.onrender.com/api/product/products";
+//         ? `https://deva-groupon.onrender.com/api/product/products/${id}`
+//         : "https://deva-groupon.onrender.com/api/product/products";
 
 //       const method = isEditMode ? "PUT" : "POST";
 
@@ -1114,7 +1114,7 @@ function AddProductContent() {
   const fetchCategories = async () => {
     try {
       const res = await fetch(
-        "https://devagroupon-1.onrender.com/api/product/categories"
+        "https://deva-groupon.onrender.com/api/product/categories"
       );
       const data = await res.json();
       if (data.success) {
@@ -1140,7 +1140,7 @@ function AddProductContent() {
       console.log("Fetching product with ID:", id);
 
       const response = await axios.get(
-        `https://devagroupon-1.onrender.com/api/product/products/${id}`
+        `https://deva-groupon.onrender.com/api/product/products/${id}`
       );
       console.log("Full API Response:", response);
 
@@ -1203,7 +1203,7 @@ function AddProductContent() {
         if (product.thumbImg) {
           const thumbUrl = product.thumbImg.startsWith("http")
             ? product.thumbImg
-            : `https://devagroupon-1.onrender.com/${product.thumbImg}`;
+            : `https://deva-groupon.onrender.com/${product.thumbImg}`;
           setImagePreview(thumbUrl);
           console.log("Thumbnail preview set:", thumbUrl);
         }
@@ -1212,7 +1212,7 @@ function AddProductContent() {
         if (product.galleryImg?.length > 0) {
           const galleryUrls = product.galleryImg.map((img) =>
             typeof img === "string" && !img.startsWith("http")
-              ? `https://devagroupon-1.onrender.com/${img}`
+              ? `https://deva-groupon.onrender.com/${img}`
               : img
           );
           setGalleryPreviews(galleryUrls);
@@ -1366,8 +1366,8 @@ function AddProductContent() {
       }
 
       const url = isEditMode
-        ? `https://devagroupon-1.onrender.com/api/product/products/${id}`
-        : "https://devagroupon-1.onrender.com/api/product/products";
+        ? `https://deva-groupon.onrender.com/api/product/products/${id}`
+        : "https://deva-groupon.onrender.com/api/product/products";
 
       const method = isEditMode ? "PUT" : "POST";
 

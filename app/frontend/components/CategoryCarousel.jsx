@@ -78,7 +78,7 @@ const CategoryCarousel = () => {
       // Remove any double slashes that might occur
       cleanPath = cleanPath.replace(/\/+/g, '/');
 
-      const fullUrl = `${'https://devagroupon-1.onrender.com'}${cleanPath}`;
+      const fullUrl = `${'https://deva-groupon.onrender.com'}${cleanPath}`;
 
       // Validate URL
       new URL(fullUrl);

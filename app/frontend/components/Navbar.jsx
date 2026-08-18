@@ -1552,7 +1552,7 @@ export default function Navbar() {
       let cleanPath = imgPath.startsWith('/') ? imgPath : `/${imgPath}`;
       cleanPath = cleanPath.replace(/\/+/g, '/');
 
-      const fullUrl = `${'https://devagroupon-1.onrender.com'}${cleanPath}`;
+      const fullUrl = `${'https://deva-groupon.onrender.com'}${cleanPath}`;
 
       new URL(fullUrl);
       return fullUrl;
